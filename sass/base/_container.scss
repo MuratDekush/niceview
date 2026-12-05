@@ -1,0 +1,21 @@
+.container {
+    max-width: 1176px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    outline: solid red;
+
+    @media (min-width:300px){
+        width:300px;
+    }
+
+     @media (min-width:736px){
+        width:736px;
+        padding: 0 16px 0  16px;
+    }
+
+     @media (min-width:1176px){
+        width:1176px; 
+    }
+}
