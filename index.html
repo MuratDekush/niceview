@@ -21,16 +21,32 @@
   </head>
   <body>
     <header class="header">
-      <div class="container">
-        <a href="" class="header-logo">NICEVIEW</a>
-        <button class="header-but">
-          <svg class="header-menu">
+      <div class="container header__div">
+       <svg class="header__svg">
+            <use
+              href="./sass/img/symbol-defs.svg#nice-wiev"
+              class="header__icon"
+            ></use>
+          </svg>
+        <button class="header__but">
+          <svg class="header__menu">
             <use
               href="./sass/img/symbol-defs.svg#icon-burger"
-              class="header-burger"
+              class="header__burger"
             ></use>
           </svg>
         </button>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li class="header__items">Home</li>
+            <li class="header__items">About</li>
+            <li class="header__items">Apartments</li>
+            <li class="header__items">Infrastructure</li>
+            <li class="header__items">Gallery</li>
+            <li class="header__items">Contacts</li>
+          </ul>
+        </nav>
       </div>
     </header>
     <main>
@@ -108,12 +124,35 @@
       <section class="info">
         <div class="container">
           <h2 class="info-title">Infrastructure</h2>
+
+          <div class="info-bcg">
+            <ul class="info-ul">
+              <li class="info-item">
+                <p class="info-time">2 minutes walk</p>
+                <p class="info-text">to the supermarket</p>
+              </li>
+              <li class="info-item">
+                <p class="info-text">to the coffee shop</p>
+                <p class="info-time">4 minutes walk</p>
+              </li>
+              <li class="info-item">
+                <p class="info-time">7 minutes walk</p>
+                <p class="info-text">to the nearest park</p>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 
       <section class="gallery">
         <div class="container">
           <h2 class="gallery-title">Gallery</h2>
+
+          <ul class="gallery-pic">
+            <li class="gallery-img"><img src="./sass/img/park2.webp" alt=""></li>
+            <li class="gallery-img"><img src="./sass/img/houses.webp" alt=""></li>
+            <li class="gallery-img"><img src="./sass/img/park.webp" alt=""></li>
+          </ul>
         </div>
       </section>
 
@@ -169,10 +208,10 @@
 
         <h3 class="footer-subtitle">Contacts</h3>
         <div class="footer-contacts">
-        <a href="" class="footer-contact">(406) 555-0120</a>
-        <p class="footer-adres">ul. ChodkiewiczaKarola 111, Chorzów</p>
-        <a href="" class="footer-mail"> deanna.curtis@example.com </a>
-</div>
+          <a href="" class="footer-contact">(406) 555-0120</a>
+          <p class="footer-adres">ul. ChodkiewiczaKarola 111, Chorzów</p>
+          <a href="" class="footer-mail"> deanna.curtis@example.com </a>
+        </div>
         <a href="" class="footer-icons">
           <svg class="footer-svg">
             <use
