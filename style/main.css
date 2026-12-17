@@ -119,4 +119,53 @@ body {
   .header__list {
     margin-left: 144px;
   }
+}
+.hero {
+  padding-top: 15px;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero__title {
+  font-weight: 400;
+  font-size: 48px;
+  color: #7e6d53;
+}
+@media (min-width: 736px) {
+  .hero__title {
+    font-weight: 400;
+    font-size: 72px;
+    color: #7e6d53;
+  }
+}
+.hero__text {
+  font-weight: 300;
+  font-size: 16px;
+  text-align: center;
+  color: #7e6d53;
+}
+@media (min-width: 736px) {
+  .hero__text {
+    font-weight: 300;
+    font-size: 24px;
+    color: #7e6d53;
+  }
+}
+.hero__button {
+  font-weight: 300;
+  font-size: 20px;
+  color: #2d2a22;
+  border-radius: 16px;
+  padding: 14px 28px;
+  width: 200px;
+  height: 50px;
+  background: #fcfcfb;
+}
+@media (min-width: 736px) {
+  .hero__button {
+    font-weight: 300;
+    font-size: 24px;
+    color: #2d2a22;
+  }
 }/*# sourceMappingURL=main.css.map */
