@@ -75,9 +75,7 @@ body {
 @media (min-width: 736px) {
   .header__svg {
     display: block;
-    width: px;
     height: 31px;
-    background-color: red;
   }
 }
 .header__menu {
@@ -120,17 +118,47 @@ body {
     margin-left: 144px;
   }
 }
+
 .hero {
   padding-top: 15px;
   padding-bottom: 60px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-image: url(../img/phone/hero-bcg@1x.webp);
+}
+@media (min-device-pixel-ratio: 2), (min-resolution: 192dpi), (min-resolution: 2dppx) {
+  .hero {
+    background-image: url(../img/phone/hero-bcg@2x.webp);
+  }
+}
+@media (min-width: 736px) {
+  .hero {
+    padding-top: 32px;
+    padding-bottom: 100px;
+    background-image: url(../img/tablet/hero-bcg@1x.webp);
+  }
+}
+@media (min-device-pixel-ratio: 2), (min-resolution: 192dpi), (min-resolution: 2dppx) {
+  .hero {
+    background-image: url(../img/tablet/hero-bcg@2x.webp);
+  }
+}
+@media (min-width: 1176px) {
+  .hero {
+    background-image: url(../img/desktop/hero-bcg@1x.webp);
+  }
+}
+@media (min-device-pixel-ratio: 2), (min-resolution: 192dpi), (min-resolution: 2dppx) {
+  .hero {
+    background-image: url(../../img/desktop/hero-bcg@2x.webp);
+  }
 }
 .hero__title {
   font-weight: 400;
   font-size: 48px;
   color: #7e6d53;
+  text-align: center;
 }
 @media (min-width: 736px) {
   .hero__title {
@@ -140,10 +168,14 @@ body {
   }
 }
 .hero__text {
+  width: 184px;
+  height: 48px;
+  margin: auto;
   font-weight: 300;
   font-size: 16px;
   text-align: center;
   color: #7e6d53;
+  margin-bottom: 246px;
 }
 @media (min-width: 736px) {
   .hero__text {
@@ -153,6 +185,7 @@ body {
   }
 }
 .hero__button {
+  display: block;
   font-weight: 300;
   font-size: 20px;
   color: #2d2a22;
@@ -161,6 +194,8 @@ body {
   width: 200px;
   height: 50px;
   background: #fcfcfb;
+  margin: auto;
+  border: none;
 }
 @media (min-width: 736px) {
   .hero__button {
@@ -168,4 +203,19 @@ body {
     font-size: 24px;
     color: #2d2a22;
   }
+}
+
+.about {
+  padding-top: 60px;
+}
+
+.about-svg {
+  width: 32px;
+  height: 32px;
+}
+
+.about-subtext {
+  font-weight: 400;
+  font-size: 16px;
+  color: #7e6d53;
 }/*# sourceMappingURL=main.css.map */
