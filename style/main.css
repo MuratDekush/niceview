@@ -211,7 +211,7 @@ body {
 .about__svg {
   width: 32px;
   height: 32px;
-  background-color: transparent;
+  margin-bottom: 24px;
 }
 .about__subtext {
   font-weight: 400;
@@ -222,9 +222,89 @@ body {
   font-weight: 300;
   font-size: 16px;
   color: #2d2a22;
+  padding-bottom: 8px;
+}
+@media (min-width: 736px) {
+  .about__subtitle {
+    font-size: 24px;
+  }
+}
+@media (min-width: 1176px) {
+  .about__subtitle {
+    margin-bottom: 16px;
+  }
 }
 .about__info {
   font-weight: 300;
   font-size: 12px;
   color: #7e6d53;
+  padding-bottom: 20px;
+}
+@media (min-width: 736px) {
+  .about__info {
+    font-size: 16px;
+  }
+}
+.about__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 32px;
+}
+@media (min-width: 736px) {
+  .about__list {
+    width: 50%;
+    row-gap: 60px;
+  }
+}
+@media (min-width: 736px) {
+  .about__list {
+    gap: 104;
+    row-gap: 92px;
+  }
+}
+.about__item {
+  width: 130px;
+}
+@media (min-width: 736px) {
+  .about__item {
+    width: 152px;
+  }
+}
+@media (min-width: 1176px) {
+  .about__item {
+    width: 235px;
+  }
+}
+.about__img {
+  height: 280px;
+}
+@media (min-width: 736px) {
+  .about__img {
+    height: 400px;
+  }
+}
+@media (min-width: 736px) {
+  .about__div {
+    display: flex;
+    align-items: center;
+  }
+}
+@media (min-width: 736px) {
+  .about__text {
+    width: 336px;
+    height: 172px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+@media (min-width: 1176px) {
+  .about__text {
+    padding-left: 122px;
+    width: 450px;
+    height: 148px;
+  }
 }/*# sourceMappingURL=main.css.map */
