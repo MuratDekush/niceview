@@ -208,14 +208,23 @@ body {
 .about {
   padding-top: 60px;
 }
-
-.about-svg {
+.about__svg {
   width: 32px;
   height: 32px;
+  background-color: transparent;
 }
-
-.about-subtext {
+.about__subtext {
   font-weight: 400;
   font-size: 16px;
+  color: #7e6d53;
+}
+.about__subtitle {
+  font-weight: 300;
+  font-size: 16px;
+  color: #2d2a22;
+}
+.about__info {
+  font-weight: 300;
+  font-size: 12px;
   color: #7e6d53;
 }/*# sourceMappingURL=main.css.map */
