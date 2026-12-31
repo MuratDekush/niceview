@@ -103,44 +103,48 @@
 
       <section class="appart">
         <div class="container">
-          <h2 class="appart-title">Choose your apartment</h2>
-          <ul class="appart-maps">
-            <li class="appart-map">
-              <img class="appart-img" src="./sass/img/appart1.webp" alt="" />
-              <h3 class="appart-types">Type 1</h3>
-              <p class="appart-info">total area 23 meters</p>
+          <h2 class="appart__title">Choose your apartment</h2>
+          <div class="appart__div">
+          <ul class="appart__maps">
+            <li class="appart__map">
+              <source srcset="./img/desktop/comp-desktop@1x.webp 1x,./img/desktop/comp-desktop@2x.webp 2x " media="(min-width:1200px)">
+             <source src="./img/"> 
+              <img class="appart__img" src="./img/appart1.webp" alt="" />
+              <h3 class="appart__types">Type 1</h3>
+              <p class="appart__info">total area 23 meters</p>
             </li>
-            <li class="appart-map">
-              <img class="appart-img" src="./sass/img/appart2.webp" alt="" />
-              <h3 class="appart-types">Type 2</h3>
-              <p class="appart-info">total area 27 meters</p>
+            <li class="appart__map">
+              <img class="appart__img" src="./sass/img/appart2.webp" alt="" />
+              <h3 class="appart__types">Type 2</h3>
+              <p class="appart__info">total area 27 meters</p>
             </li>
-            <li class="appart-map">
-              <img class="appart-img" src="./sass/img/appart3.webp" alt="" />
-              <h3 class="appart-types">Type 3</h3>
-              <p class="appart-info">total area 31 meters</p>
+            <li class="appart__map">
+              <img class="appart__img" src="./sass/img/appart3.webp" alt="" />
+              <h3 class="appart__types">Type 3</h3>
+              <p class="appart__info">total area 31 meters</p>
             </li>
           </ul>
-          <button class="appart-button" type="submit">Download catalog</button>
+          <button class="appart__button" type="submit">Download catalog</button>
+        </div>
         </div>
       </section>
       <section class="info">
         <div class="container">
-          <h2 class="info-title">Infrastructure</h2>
+          <h2 class="info__title">Infrastructure</h2>
 
-          <div class="info-bcg">
-            <ul class="info-ul">
-              <li class="info-item">
-                <p class="info-time">2 minutes walk</p>
-                <p class="info-text">to the supermarket</p>
+          <div class="info__bcg">
+            <ul class="info__ul">
+              <li class="info__item">
+                <p class="info__time">2 minutes walk</p>
+                <p class="info__text">to the supermarket</p>
               </li>
-              <li class="info-item">
-                <p class="info-text">to the coffee shop</p>
-                <p class="info-time">4 minutes walk</p>
+              <li class="info__item">
+                <p class="info__text">to the coffee shop</p>
+                <p class="info__time">4 minutes walk</p>
               </li>
-              <li class="info-item">
-                <p class="info-time">7 minutes walk</p>
-                <p class="info-text">to the nearest park</p>
+              <li class="info__item">
+                <p class="info__time">7 minutes walk</p>
+                <p class="info__text">to the nearest park</p>
               </li>
             </ul>
           </div>

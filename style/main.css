@@ -207,6 +207,7 @@ body {
 
 .about {
   padding-top: 60px;
+  padding-bottom: 60px;
 }
 .about__svg {
   width: 32px;
@@ -307,4 +308,57 @@ body {
     width: 450px;
     height: 148px;
   }
+}
+
+.appart__title {
+  font-weight: 500;
+  font-size: 28px;
+  color: #7e6d53;
+}
+.appart__map {
+  border: 2px solid #7e6d53;
+  border-radius: 16px;
+  width: 280px;
+  height: 383px;
+  box-shadow: 0 4px 25px 0 rgba(0, 0, 0, 0.15);
+}
+.appart__maps {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-color: red;
+}
+.appart__types {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 120%;
+  color: #2d2a22;
+}
+.appart__info {
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 130%;
+  color: #7e6d53;
+}
+.appart__button {
+  font-weight: 500;
+  font-size: 18px;
+  color: #fcfcfb;
+  border-radius: 16px;
+  padding: 14px 28px;
+  width: 240px;
+  height: 54px;
+  background: #7e6d53;
+  margin-bottom: 32px;
+}
+.info {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.info__title {
+  font-weight: 500;
+  font-size: 28px;
+  color: #7e6d53;
 }/*# sourceMappingURL=main.css.map */
